@@ -1,0 +1,38 @@
+Path2Cell 第三方代码与模型说明
+
+CLAM
+----
+© Mahmood Lab
+https://github.com/mahmoodlab/CLAM
+
+原项目采用 GNU General Public License version 3。许可全文随附于
+LICENSE-CLAM.md。上游 README 也提到非商业学术用途。请查阅原始声明。
+https://github.com/mahmoodlab/CLAM/blob/53e2409d4a8189c682c173382964a85f114f923c/docs/README.md#license
+https://github.com/mahmoodlab/CLAM/blob/53e2409d4a8189c682c173382964a85f114f923c/LICENSE.md
+
+Path2Cell 于 2026-12-22 整理了以下衍生模块。路径均相对于
+src/Path2Cell/_vendor/，对应上游仓库中的同名路径。
+
+* models/model_clam.py
+  整理门控注意力、单分支与多分支分类器，以及训练时的特征返回方式。
+* wsi_core/WholeSlideImage.py
+  精简组织分割和图块坐标生成，调整金字塔倍率换算与轮廓筛选。
+* dataset_modules/wsi_dataset.py
+  整理图块读取和缩放，统一坐标基准及空图块检查。
+
+CLAM 衍生部分保留 GPLv3 许可。根目录的 MIT 许可适用于 Path2Cell
+的原创部分，分发包含上述模块的组合程序时须遵守 GPLv3 的要求。
+
+参考文献
+Lu, M. Y. et al. Data-efficient and weakly supervised computational
+pathology on whole-slide images. Nature Biomedical Engineering 5,
+555–570 (2021). https://doi.org/10.1038/s41551-020-00682-w
+
+图像编码器
+----------
+训练时使用的 ResNet50 预训练权重独立获取，不随源码或安装包分发。
+模型及其使用说明见
+https://huggingface.co/timm/resnet50.a1_in1k/tree/767268603ca0cb0bfe326fa87277f19c419566ef
+
+本仓库不包含研究用切片、患者记录或训练好的亚群权重。
+examples/labels.csv 仅演示标注格式。

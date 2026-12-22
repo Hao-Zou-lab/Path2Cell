@@ -1,0 +1,3 @@
+include LICENSE LICENSE-CLAM.md LICENSE-THIRD-PARTY
+include examples/*.yaml examples/*.py examples/labels.csv
+include tests/*.py

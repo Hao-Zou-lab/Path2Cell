@@ -1,0 +1,55 @@
+# 教程中的两个亚群。名称与标注表的两列一致，训练完成后生成各自的模型。
+targets:
+  - name: POSTN
+  - name: SPP1
+
+encoder:
+  name: resnet50_trunc
+  checkpoint: resnet50_a1_in1k.safetensors
+  image_size: 224
+  feature_dim: 1024
+
+model:
+  model_type: clam_sb
+  model_size: small
+  dropout: 0.25  # 仅训练时启用
+  n_classes: 2
+  embed_dim: 1024
+
+training:
+  epochs: 200
+  learning_rate: 0.0001
+  weight_decay: 0.00001
+  seed: 1
+  bag_weight: 0.7  # 切片分类损失占比
+  k_sample: 8     # 每张切片最多各取 8 个高注意力和低注意力图块
+
+patching:
+  patch_size: 256
+  step_size: 256
+  level: 0
+  custom_downsample: 1
+  contour_fn: four_pt_easy
+  use_center_shift: false  # 仅影响 four_pt_hard
+  batch_size: 64
+
+segmentation:
+  seg_level: -1  # 按切片自动选择接近 64 倍降采样的层
+  sthresh: 8
+  mthresh: 7
+  close: 4
+  use_otsu: false
+  keep_ids: []
+  exclude_ids: []
+  a_t: 100  # 最小组织面积，以原始倍率 512×512 区域为单位
+  a_h: 16
+  max_n_holes: 8
+
+metrics:
+  colocation_quantile: 0.75
+  strict_greater: true
+
+plots:
+  cmap: jet
+  alpha: 0.6
+  max_edge: 4096

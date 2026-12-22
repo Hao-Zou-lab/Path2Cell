@@ -1,0 +1,7 @@
+slide,patient_id,split,POSTN,SPP1
+slides/001.svs,P001,train,高,低
+slides/002.svs,P002,train,低,高
+slides/003.svs,P003,train,低,低
+slides/004.svs,P004,train,高,高
+slides/005.svs,P005,val,高,低
+slides/006.svs,P006,val,低,高
