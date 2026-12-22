@@ -42,9 +42,13 @@ def _read_labels(path, targets):
         raise ValueError("每张切片在标注表中只能出现一次")
     for target in targets:
         high = target.positive_class
-        labels = table[target.name].map({"高": high, "低": 1 - high})
+        labels = (
+            table[target.name]
+            .str.lower()
+            .map({"高": high, "低": 1 - high, "high": high, "low": 1 - high})
+        )
         if labels.isna().any():
-            raise ValueError(f"{target.name} 列请填写“高”或“低”")
+            raise ValueError(f"{target.name} 列请填写“高”或“低”（High / Low）")
         if (labels.groupby(table.split).nunique() < 2).any():
             raise ValueError(f"{target.name} 在训练集和验证集中都要有高、低两类切片")
         table[target.name] = labels

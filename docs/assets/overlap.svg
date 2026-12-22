@@ -1,0 +1,77 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="940" height="276" viewBox="0 0 940 276" role="img" aria-labelledby="title desc">
+  <title id="title">Path2Cell · POSTN × SPP1</title>
+  <desc id="desc">Each model selects four of the same sixteen patches. Two patches are shared, six are selected by either model, and the Jaccard index is 0.333.</desc>
+  <rect width="940" height="276" rx="18" fill="#F7F9FC"/>
+  <g font-family="Arial, Helvetica, sans-serif" fill="#1D2348">
+  <g transform="translate(38 0)">
+    <text x="78" y="40" text-anchor="middle" font-size="20" font-weight="bold">POSTN</text>
+    <rect x="0" y="60" width="35" height="35" rx="6" fill="#D6D8DB"/>
+    <rect x="40" y="60" width="35" height="35" rx="6" fill="#E88B88"/>
+    <rect x="80" y="60" width="35" height="35" rx="6" fill="#D6D8DB"/>
+    <rect x="120" y="60" width="35" height="35" rx="6" fill="#D6D8DB"/>
+    <rect x="0" y="100" width="35" height="35" rx="6" fill="#D6D8DB"/>
+    <rect x="40" y="100" width="35" height="35" rx="6" fill="#E88B88"/>
+    <rect x="80" y="100" width="35" height="35" rx="6" fill="#E88B88"/>
+    <rect x="120" y="100" width="35" height="35" rx="6" fill="#D6D8DB"/>
+    <rect x="0" y="140" width="35" height="35" rx="6" fill="#D6D8DB"/>
+    <rect x="40" y="140" width="35" height="35" rx="6" fill="#D6D8DB"/>
+    <rect x="80" y="140" width="35" height="35" rx="6" fill="#E88B88"/>
+    <rect x="120" y="140" width="35" height="35" rx="6" fill="#D6D8DB"/>
+    <rect x="0" y="180" width="35" height="35" rx="6" fill="#D6D8DB"/>
+    <rect x="40" y="180" width="35" height="35" rx="6" fill="#D6D8DB"/>
+    <rect x="80" y="180" width="35" height="35" rx="6" fill="#D6D8DB"/>
+    <rect x="120" y="180" width="35" height="35" rx="6" fill="#D6D8DB"/>
+    <text x="78" y="247" text-anchor="middle" font-size="18" fill="#465371">4 / 16</text>
+  </g>
+  <g transform="translate(260 0)">
+    <text x="78" y="40" text-anchor="middle" font-size="20" font-weight="bold">SPP1</text>
+    <rect x="0" y="60" width="35" height="35" rx="6" fill="#D6D8DB"/>
+    <rect x="40" y="60" width="35" height="35" rx="6" fill="#D6D8DB"/>
+    <rect x="80" y="60" width="35" height="35" rx="6" fill="#D6D8DB"/>
+    <rect x="120" y="60" width="35" height="35" rx="6" fill="#D6D8DB"/>
+    <rect x="0" y="100" width="35" height="35" rx="6" fill="#D6D8DB"/>
+    <rect x="40" y="100" width="35" height="35" rx="6" fill="#6598CE"/>
+    <rect x="80" y="100" width="35" height="35" rx="6" fill="#6598CE"/>
+    <rect x="120" y="100" width="35" height="35" rx="6" fill="#D6D8DB"/>
+    <rect x="0" y="140" width="35" height="35" rx="6" fill="#D6D8DB"/>
+    <rect x="40" y="140" width="35" height="35" rx="6" fill="#6598CE"/>
+    <rect x="80" y="140" width="35" height="35" rx="6" fill="#D6D8DB"/>
+    <rect x="120" y="140" width="35" height="35" rx="6" fill="#D6D8DB"/>
+    <rect x="0" y="180" width="35" height="35" rx="6" fill="#D6D8DB"/>
+    <rect x="40" y="180" width="35" height="35" rx="6" fill="#6598CE"/>
+    <rect x="80" y="180" width="35" height="35" rx="6" fill="#D6D8DB"/>
+    <rect x="120" y="180" width="35" height="35" rx="6" fill="#D6D8DB"/>
+    <text x="78" y="247" text-anchor="middle" font-size="18" fill="#465371">4 / 16</text>
+  </g>
+  <g transform="translate(491 0)">
+    <text x="78" y="40" text-anchor="middle" font-size="20" font-weight="bold">POSTN + SPP1</text>
+    <rect x="0" y="60" width="35" height="35" rx="6" fill="#D6D8DB"/>
+    <rect x="40" y="60" width="35" height="35" rx="6" fill="#E88B88"/>
+    <rect x="80" y="60" width="35" height="35" rx="6" fill="#D6D8DB"/>
+    <rect x="120" y="60" width="35" height="35" rx="6" fill="#D6D8DB"/>
+    <rect x="0" y="100" width="35" height="35" rx="6" fill="#D6D8DB"/>
+    <rect x="40" y="100" width="35" height="35" rx="6" fill="#9A64B2"/>
+    <circle cx="57.5" cy="117.5" r="5" fill="#fff"/>
+    <rect x="80" y="100" width="35" height="35" rx="6" fill="#9A64B2"/>
+    <circle cx="97.5" cy="117.5" r="5" fill="#fff"/>
+    <rect x="120" y="100" width="35" height="35" rx="6" fill="#D6D8DB"/>
+    <rect x="0" y="140" width="35" height="35" rx="6" fill="#D6D8DB"/>
+    <rect x="40" y="140" width="35" height="35" rx="6" fill="#6598CE"/>
+    <rect x="80" y="140" width="35" height="35" rx="6" fill="#E88B88"/>
+    <rect x="120" y="140" width="35" height="35" rx="6" fill="#D6D8DB"/>
+    <rect x="0" y="180" width="35" height="35" rx="6" fill="#D6D8DB"/>
+    <rect x="40" y="180" width="35" height="35" rx="6" fill="#6598CE"/>
+    <rect x="80" y="180" width="35" height="35" rx="6" fill="#D6D8DB"/>
+    <rect x="120" y="180" width="35" height="35" rx="6" fill="#D6D8DB"/>
+    <text x="78" y="247" text-anchor="middle" font-size="18" fill="#465371">6 / 16</text>
+  </g>
+    <path d="M213 138h28m-14 -14v28m209 -14h33m-11 -11 11 11-11 11" stroke="#77839B" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" fill="none"/>
+    <path d="M691 38v200" stroke="#D7E0EB" stroke-width="2"/>
+    <g>
+      <text x="816" y="65" text-anchor="middle" fill="#465371" font-size="17" letter-spacing="1.4" font-weight="bold">COLOCATION</text>
+      <text x="816" y="121" text-anchor="middle" font-size="30" font-weight="bold">2 ÷ 6</text>
+      <text x="816" y="196" text-anchor="middle" fill="#007F82" font-size="57" font-weight="bold">0.333</text>
+    </g>
+    <path d="M750 142h133" stroke="#CAD5DF" stroke-width="1.5"/>
+  </g>
+</svg>

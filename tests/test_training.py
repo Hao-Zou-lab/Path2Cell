@@ -1,5 +1,7 @@
 """只替换图像编码器，离线验证双目标训练、模型保存和重新预测。"""
 
+from pathlib import Path
+
 import numpy as np
 import pandas as pd
 from PIL import Image
@@ -8,6 +10,24 @@ import torch
 
 import Path2Cell as p2c
 from Path2Cell import features, pipeline, training
+
+
+def test_bilingual_label_templates(tmp_path):
+    examples = Path(__file__).parents[1] / "examples"
+    (tmp_path / "slides").mkdir()
+    for name in pd.read_csv(examples / "labels.csv").slide:
+        (tmp_path / name).touch()
+    targets = p2c.load_config(p2c.default_config_path()).targets
+
+    def read_template(name):
+        path = tmp_path / name
+        path.write_bytes((examples / name).read_bytes())
+        return training._read_labels(path, targets)
+
+    chinese = read_template("labels.csv")
+    english = read_template("labels.en.csv")
+    pd.testing.assert_frame_equal(chinese, english)
+    assert english.loc[0, ["POSTN", "SPP1"]].tolist() == [1, 0]
 
 
 @pytest.fixture

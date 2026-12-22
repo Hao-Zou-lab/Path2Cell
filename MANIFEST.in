@@ -1,3 +1,5 @@
 include LICENSE LICENSE-CLAM.md LICENSE-THIRD-PARTY
-include examples/*.yaml examples/*.py examples/labels.csv
+include README.en.md
+include docs/assets/path2cell-banner.png docs/assets/path2cell-logo.png docs/assets/overlap.svg
+include examples/*.yaml examples/*.py examples/labels.csv examples/labels.en.csv
 include tests/*.py
